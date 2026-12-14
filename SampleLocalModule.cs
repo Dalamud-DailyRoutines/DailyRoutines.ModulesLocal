@@ -11,7 +11,7 @@ internal class SampleLocalModule : ModuleBase
     {
         Title       = "示例本地模块",
         Description = "用于演示本地模块基本结构的示例模块。",
-        Category    = ModuleCategory.General,
+        Category    = ModuleCategory.System,
         Author      = ["DailyRoutines"]
     };
 
